@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEETY AANA | Official Telegram Channel</title>
+
+    <!-- Paste Meta Pixel Code Here -->
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration & Animations -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-glow': 'pulseGlow 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'border-spin': 'borderGlow 4s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        pulseGlow: {
+                            '0%, 100%': {
+                                transform: 'scale(1)',
+                                boxShadow: '0 0 20px rgba(0, 136, 204, 0.55), 0 0 40px rgba(6, 182, 212, 0.25)',
+                            },
+                            '50%': {
+                                transform: 'scale(1.03)',
+                                boxShadow: '0 0 32px rgba(0, 136, 204, 0.85), 0 0 56px rgba(245, 158, 11, 0.35)',
+                            },
+                        },
+                        borderGlow: {
+                            '0%, 100%': {
+                                boxShadow: '0 0 25px rgba(245, 158, 11, 0.5), inset 0 0 15px rgba(245, 158, 11, 0.2)',
+                            },
+                            '50%': {
+                                boxShadow: '0 0 35px rgba(6, 182, 212, 0.6), inset 0 0 20px rgba(6, 182, 212, 0.25)',
+                            },
+                        },
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+<body class="bg-[#070709] text-white font-sans antialiased min-h-screen flex flex-col justify-between overflow-x-hidden selection:bg-amber-500/30 selection:text-amber-200">
+
+    <!-- Subtle Ambient Background Glows -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10">
+        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-0 right-1/4 w-[350px] h-[350px] bg-cyan-500/10 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Main Mobile-First Container -->
+    <main class="w-full max-w-md mx-auto px-5 py-8 sm:py-12 flex flex-col items-center text-center flex-grow">
+
+        <!-- 1. Circular Profile Picture / Logo Placeholder -->
+        <div class="relative mb-5">
+            <!-- Outer glowing ring -->
+            <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-tr from-amber-500 via-yellow-400 to-cyan-400 animate-border-spin flex items-center justify-center">
+                <div class="w-full h-full rounded-full bg-[#0f0f14] flex items-center justify-center border border-white/10">
+                    <span class="text-3xl sm:text-4xl font-black tracking-tighter bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-600 bg-clip-text text-transparent select-none">
+                        SA
+                    </span>
+                </div>
+            </div>
+            <!-- Live Online Indicator Dot -->
+            <span class="absolute bottom-1.5 right-1.5 flex h-5 w-5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-5 w-5 bg-emerald-500 border-2 border-[#070709]"></span>
+            </span>
+        </div>
+
+        <!-- 2. Brand Title with Blue Verified Badge -->
+        <div class="flex items-center justify-center gap-2 mb-2">
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-wide text-white">
+                SHEETY AANA
+            </h1>
+            <!-- Telegram-style Blue Verified Badge SVG -->
+            <svg class="w-6 h-6 text-[#2AABEE] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-label="Verified">
+                <path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484zm-6.616-3.334l-4.334 6.5c-.145.217-.382.334-.625.334-.143 0-.288-.04-.416-.126l-.115-.094-2.415-2.415c-.293-.293-.293-.768 0-1.06s.768-.294 1.06 0l1.77 1.767 3.825-5.74c.23-.345.696-.436 1.04-.207.346.23.44.696.21 1.04z"/>
+            </svg>
+        </div>
+
+        <!-- 3. Short, Punchy Tagline -->
+        <p class="text-sm sm:text-base text-zinc-300 font-medium leading-relaxed max-w-xs mb-4">
+            Official Telegram Channel <span class="text-amber-400 font-bold mx-1">|</span> Daily Updates &amp; Exclusive Access
+        </p>
+
+        <!-- 4. Prominent Subscriber Count / Trust Indicator Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-amber-500/30 text-xs sm:text-sm font-semibold text-amber-300 mb-7 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Active Community &bull; Join Free</span>
+        </div>
+
+        <!-- 5. Strong Glowing Primary Call-To-Action Button -->
+        <a
+            href="https://t.me/+_SIf7L-PQt9kMWRl"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackTelegramLead()"
+            class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-[#0088cc] via-[#1ea4e8] to-cyan-500 hover:from-[#0077b3] hover:to-cyan-400 text-white font-extrabold text-base sm:text-lg tracking-wide flex items-center justify-center gap-3 animate-pulse-glow transition-all duration-200 active:scale-[0.98] cursor-pointer mb-8"
+        >
+            <!-- Telegram Paper Plane Icon -->
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>JOIN TELEGRAM CHANNEL</span>
+        </a>
+
+        <!-- 6. Three Concise Highlight Cards -->
+        <section class="w-full space-y-3 mb-8 text-left" aria-label="Channel Benefits">
+            <!-- Card 1 -->
+            <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-[#111117]/90 border border-white/10 hover:border-amber-500/40 transition-colors">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-sm sm:text-base font-bold text-white">Instant Notifications</h2>
+                    <p class="text-xs sm:text-sm text-zinc-400">Get real-time alerts and updates straight to your phone.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-[#111117]/90 border border-white/10 hover:border-cyan-500/40 transition-colors">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center shrink-0 text-cyan-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-sm sm:text-base font-bold text-white">Exclusive Content</h2>
+                    <p class="text-xs sm:text-sm text-zinc-400">Access member-only insights shared inside the channel.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-[#111117]/90 border border-white/10 hover:border-emerald-500/40 transition-colors">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center shrink-0 text-emerald-400">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="text-sm sm:text-base font-bold text-white">100% Free to Join</h2>
+                    <p class="text-xs sm:text-sm text-zinc-400">Open Telegram link—no hidden fees or sign-up forms.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Secondary Subtle CTA Button -->
+        <a
+            href="https://t.me/+_SIf7L-PQt9kMWRl"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="trackTelegramLead()"
+            class="w-full py-3.5 px-6 rounded-xl bg-white/5 hover:bg-white/10 border border-amber-500/40 hover:border-amber-400 text-amber-300 font-semibold text-sm sm:text-base transition-all duration-200 flex items-center justify-center gap-2 active:scale-[0.98]"
+        >
+            <span>Open in Telegram</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            </svg>
+        </a>
+
+    </main>
+
+    <!-- 9. Minimalist Footer with Disclaimer -->
+    <footer class="w-full max-w-md mx-auto px-5 pb-7 pt-2 text-center">
+        <p class="text-[11px] sm:text-xs text-zinc-500 leading-relaxed">
+            Disclaimer: This page is for informational and community access purposes only. We are not affiliated with, endorsed by, or officially connected with Telegram or Meta Platforms, Inc.
+        </p>
+        <p class="text-[11px] text-zinc-600 mt-2">
+            &copy; 2026 Sheety Aana. All rights reserved.
+        </p>
+    </footer>
+
+    <!-- Meta Pixel Lead Tracking Script -->
+    <script>
+        /**
+         * Safely triggers Meta Pixel 'Lead' event when a user clicks any Telegram CTA.
+         */
+        function trackTelegramLead() {
+            try {
+                if (typeof fbq === 'function') {
+                    fbq('track', 'Lead');
+                }
+            } catch (error) {
+                console.warn('Meta Pixel tracking skipped:', error);
+            }
+        }
+    </script>
+</body>
+</html>
